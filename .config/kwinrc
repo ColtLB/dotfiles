@@ -1,0 +1,15 @@
+[Effect-zoom]
+UsePatternUpscaler=false
+
+[Plugins]
+shakecursorEnabled=false
+
+[Wayland]
+EnablePrimarySelection=false
+
+[Xwayland]
+Scale=1
+
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
