@@ -1,0 +1,6 @@
+[/home/colt/.local/share/Trash]
+Days=2
+LimitReachedAction=1
+Percent=3
+UseSizeLimit=true
+UseTimeLimit=true
