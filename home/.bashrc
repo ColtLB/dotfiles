@@ -5,6 +5,7 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias gitcom='git add -A && git commit -m'
+alias mkexec="chmod +x"
 
 # Terminal prompt
 PS1='[\u@\h \W]\$ '
